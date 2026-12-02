@@ -1,0 +1,10 @@
+{
+  "mode": "point",
+  "owner": {
+    "github": "kintuxo"
+  },
+  "records": {
+    "CNAME": "https://kintux.netlify.app/"
+  },
+  "purpose": "My personal portfolio"
+}
