@@ -6,12 +6,13 @@ Changing the project itself instead (scripts, validation, CI, docs)? Add
 &template=improvement.md to this page's URL and reload to switch templates.
 -->
 
+If got-a.page helps you, a star on the repo is appreciated (optional, it really helps!)
+
 ## Claiming or changing a page
 
 - [ ] Page file: `pages/____.json`
 - [ ] I confirm the GitHub account opening this PR is the `owner.github` in my file.
 - [ ] I understand everything in this repo is public.
-- [ ] Please star the repo to support got-a.page.
 
 <!--
 Validation checks review your file within a minute and report back on this
