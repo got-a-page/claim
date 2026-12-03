@@ -3,9 +3,48 @@
   "owner": {
     "github": "shubhamkumarsharma03"
   },
+  "showcase": true,
   "page": {
     "type": "person",
-    "title": "Shubham's Portfolio",
-    "theme": "forest"
+    "title": "Shubham Kumar Sharma",
+    "tagline": "Backend Developer | B.Tech IT (2027) | AWS AI & ML Scholar",
+    "avatar": "https://github.com/shubhamkumarsharma03.png",
+    "theme": "forest",
+    "links": [
+      {
+        "label": "Full Portfolio",
+        "url": "https://shubhamkumarsharma03.github.io/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/shubhamkumarsharma03"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/shubhamkumarsharma03/"
+      },
+      {
+        "label": "DSViz (Live)",
+        "url": "https://dsviz.app/"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "About",
+        "text": "B.Tech Information Technology student at Engineering College, Ajmer (CGPA: 9.26/10.0) with backend development internship experience building RESTful APIs and database-driven applications using Node.js and Express.js. Strong foundation in Java, SQL, Object-Oriented Programming, and Data Structures & Algorithms."
+      },
+      {
+        "heading": "Experience",
+        "text": "Backend Development Intern at InnerWhispers Wellness LLP (Jun 2026 – Aug 2026): Built and enhanced 4 healthcare applications using Node.js, Express.js, MySQL, and 17+ RESTful APIs; integrated Email OTP authentication, Razorpay payments, and modular controller-service architecture. | IBM SkillsBuild Intern at Edunet Foundation (Jul 2025 – Aug 2025): Built machine learning workflows, data preprocessing pipelines, and model evaluations using Python and IBM Watsonx.ai."
+      },
+      {
+        "heading": "Projects",
+        "text": "EduSync: AI-powered institutional document assistant built with FastAPI, PostgreSQL, and Docker supporting PDF, HTML, and Excel ingestion with chunking, content hashing, and vector search for RAG. | Intelligent Document Querying System: End-to-end RAG capstone built with Python, Terraform, Amazon Bedrock, S3, Aurora PostgreSQL, and Streamlit. | Data Structures & Algorithms Visualizer (dsviz.app): Interactive platform for arrays, linked lists, and trees built with TypeScript, PostgreSQL, Tailwind CSS, and Supabase Auth."
+      },
+      {
+        "heading": "Technical Skills",
+        "text": "Languages: Java, C, SQL | Backend: Node.js, Express.js, REST APIs | Databases: PostgreSQL, MySQL | Cloud & Infra: AWS S3, AWS EC2, IBM Cloud | Core CS: Object-Oriented Programming, Data Structures, Algorithms."
+      }
+    ]
   }
 }
