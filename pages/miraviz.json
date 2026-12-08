@@ -1,0 +1,18 @@
+{
+  "mode": "instant",
+  "owner": {
+    "github": "mymixpom23-tech"
+  },
+  "page": {
+    "type": "person",
+    "title": "Miraviz",
+    "theme": "sunrise",
+    "tagline": "فال و چارت ماهانه | عشق، ثروت، کار، سلامت",
+    "links": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/miraviz.studio/"
+      }
+    ]
+  }
+}
