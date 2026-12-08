@@ -5,7 +5,24 @@
   },
   "page": {
     "type": "person",
-    "title": "chandrakanth",
-    "theme": "sunrise"
+    "title": "Chandrakanth",
+    "tagline": "Software Engineer | Continuous Learner | Technology Enthusiast",
+    "theme": "slate",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/r-chandrakanth"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "About",
+        "text": "I'm a software engineer passionate about building modern, scalable, and user-friendly enterprise applications. I specialize in Microsoft 365, SharePoint Online, SPFx, and web development, with a strong interest in cloud technologies, automation, system integration, and solving complex engineering challenges."
+      },
+      {
+        "heading": "Current Focus",
+        "text": "Building modern enterprise solutions, enhancing Microsoft 365 and SharePoint experiences, exploring AI-powered development, and improving application performance, automation, and developer productivity."
+      }
+    ]
   }
 }
