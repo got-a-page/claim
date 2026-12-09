@@ -1,0 +1,24 @@
+{
+  "mode": "instant",
+  "owner": {
+    "github": "itsnimadrs"
+  },
+  "page": {
+    "type": "person",
+    "title": "Nima Daris",
+    "tagline": "Front-end developer · Master's student",
+    "theme": "sunrise",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/itsnimadrs"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "About",
+        "text": "Front-end developer building web apps with modern JavaScript. Currently a master's student."
+      }
+    ]
+  }
+}
