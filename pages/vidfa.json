@@ -1,0 +1,18 @@
+{
+  "mode": "instant",
+  "owner": {
+    "github": "mehrgpt471-jpg"
+  },
+  "page": {
+    "type": "person",
+    "title": "Vidfa",
+    "theme": "slate",
+    "tagline": "ویدیوهای فارسی، ساده و سریع",
+    "sections": [
+      {
+        "heading": "About",
+        "text": "پروژه ویدیویی فارسی در حال ساخت است."
+      }
+    ]
+  }
+}
