@@ -1,18 +1,6 @@
 {
-  "mode": "instant",
-  "owner": {
-    "github": "mehrgpt471-jpg"
-  },
-  "page": {
-    "type": "person",
-    "title": "Vidfa",
-    "theme": "slate",
-    "tagline": "ویدیوهای فارسی، ساده و سریع",
-    "sections": [
-      {
-        "heading": "About",
-        "text": "پروژه ویدیویی فارسی در حال ساخت است."
-      }
-    ]
-  }
+  "mode": "point",
+  "owner": { "github": "mehrgpt471-jpg" },
+  "purpose": "Vidfa - Persian video project",
+  "records": { "CNAME": "mehrgpt471-jpg.github.io" }
 }
