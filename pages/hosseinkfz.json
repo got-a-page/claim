@@ -3,9 +3,35 @@
   "owner": {
     "github": "Hosseinkfz"
   },
+  "purpose": "Personal website of Hossein KFZ, showcasing Telegram and Rubika bots and small network/VPN tools.",
   "page": {
     "type": "person",
     "title": "Hossein KFZ",
-    "theme": "sunrise"
+    "theme": "sunrise",
+    "tagline": "Telegram and Rubika bot developer building small network and VPN tools.",
+    "sections": [
+      {
+        "heading": "About",
+        "text": "I am Hossein KFZ, a developer who creates Telegram and Rubika bots and small network/VPN tools. I build practical software for automation, group management, music playback, and connectivity, and I enjoy turning everyday problems into simple, useful tools."
+      },
+      {
+        "heading": "Projects",
+        "text": "KFZ Music Player — a music player project built for convenient playback and media handling.\n\nRubika Group Management Bot — a bot for managing Rubika groups and automating common moderation and community tasks.\n\nVPN Tools — small network and VPN utilities focused on practical connectivity workflows."
+      },
+      {
+        "heading": "Focus Areas",
+        "text": "Bot development for Telegram and Rubika, including automation, communities, and media. Lightweight network tools for networking and VPN-related tasks."
+      }
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Hosseinkfz"
+      },
+      {
+        "label": "Personal website",
+        "url": "https://hosseinkfz.github.io"
+      }
+    ]
   }
 }
