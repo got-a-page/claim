@@ -1,0 +1,29 @@
+{
+  "mode": "instant",
+  "owner": {
+    "github": "jimenez-dev-del"
+  },
+  "purpose": "BEN3h x Muse Little Sun - games, sunshine and little adventures",
+  "page": {
+    "type": "person",
+    "title": "BEN3h",
+    "tagline": "BEN3h x Muse Little Sun - games, sunshine and little adventures",
+    "theme": "sunrise",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/jimenez-dev-del"
+      },
+      {
+        "label": "itch.io",
+        "url": "https://muselittlesun.itch.io/"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "About",
+        "text": "Hi, I'm BEN3h. Welcome to my little corner of sunshine! Here I share games and little adventures with Muse Little Sun. Find my code on GitHub and play my games on itch.io."
+      }
+    ]
+  }
+}
