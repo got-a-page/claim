@@ -1,0 +1,24 @@
+{
+  "mode": "instant",
+  "owner": {
+    "github": "NumberintoRoman"
+  },
+  "page": {
+    "type": "person",
+    "title": "Number Into Roman",
+    "theme": "sunrise",
+    "tagline": "Free online Roman numeral converter",
+    "links": [
+      {
+        "label": "Number Into Roman",
+        "url": "https://www.numberintoroman.com/"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "About",
+        "text": "Number Into Roman is a free online Roman numeral converter that converts numbers to Roman numerals and Roman numerals back to numbers, with conversion tables and examples. For example, 2026 = MMXXVI, 49 = XLIX, and 1994 = MCMXCIV. Visit Number Into Roman at https://www.numberintoroman.com/ to convert numbers and Roman numerals."
+      }
+    ]
+  }
+}
