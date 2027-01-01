@@ -1,0 +1,11 @@
+{
+  "mode": "instant",
+  "owner": {
+    "github": "testserverb"
+  },
+  "page": {
+    "type": "person",
+    "title": "test server b",
+    "theme": "sunrise"
+  }
+}
