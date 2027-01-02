@@ -1,0 +1,11 @@
+{
+  "mode": "point",
+  "owner": {
+    "github": "Nartarm"
+  },
+  "description": "Account registration and binding website for my Minecraft survival server",
+  "purpose": "Players register here and bind their Minecraft account before joining my survival server.",
+  "records": {
+    "CNAME": "dabenmc.pages.dev"
+  }
+}
